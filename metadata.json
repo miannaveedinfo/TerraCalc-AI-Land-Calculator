@@ -1,0 +1,6 @@
+{
+  "name": "TerraCalc AI - Land Calculator & Property Assistant",
+  "description": "AI-powered land area measurement, zoning yield analyzer, financial ROI calculator, and smart property assessment assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
