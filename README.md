@@ -1,7 +1,7 @@
 # TerraCalc AI — Intelligent Land Calculator & Property Assistant 🏞️📐✨
 
 > **Final University Capstone Project**  
-> *Department of Civil Engineering & Computer Science*  
+> *Department of BBIT*  
 > **Grade Target:** A+ (End-to-End AI Web Application)
 
 ---
